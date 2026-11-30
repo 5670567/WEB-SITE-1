@@ -28,10 +28,10 @@ a {
 }
 
 div.head {
-    width: 100vw;
+    width: 100%;
     height: 70px;
-    background-color: #363636;
-    border-bottom: 1px solid rgb(41, 41, 41);
+    background-color: #363636e0;
+    border-bottom: 1px solid dodgerblue;
     z-index: 500;
     display: flex;
     justify-content: center;
@@ -56,6 +56,22 @@ div.menu {
     gap: 38px;
     font-weight: 400;
     color: rgb(184, 184, 184);
+    animation: "head" 1.2s 1;
+}
+
+@keyframes head {
+    0% {
+        position: relative;
+        top: -100%;
+        opacity: 0;
+    }
+
+    100% {
+        position: relative;
+        top: 0%;
+        opacity: 1;
+    }
+
 }
 
 span.Home {
@@ -63,6 +79,7 @@ span.Home {
     top: -2px;
     font-size: 14px;
     letter-spacing: 3px;
+    transition: 0.3s;   
 }
 
 span.Portfolio {
@@ -70,6 +87,7 @@ span.Portfolio {
     top: -2px;
     font-size: 14px;
     letter-spacing: 3px;
+    transition: 0.3s;
 }
 
 span.Resume {
@@ -77,6 +95,7 @@ span.Resume {
     top: -2px;
     font-size: 14px;
     letter-spacing: 3px;
+    transition: 0.3s;
 }
 
 span.About {
@@ -84,6 +103,7 @@ span.About {
     top: -2px;
     font-size: 14px;
     letter-spacing: 3px;
+    transition: 0.3s;
 }
 
 span.Contact {
@@ -91,6 +111,7 @@ span.Contact {
     top: -2px;
     font-size: 14px;
     letter-spacing: 3px;
+    transition: 0.3s;
 }
 
 span.Home:hover {
@@ -126,7 +147,7 @@ span.yin-yang:hover {
     position: fixed;
     top: 20px;
     right: 306px;
-    animation: yinyang 2s 1;
+    animation: "yinyang" 2s 1;
 }
 
 @keyframes yinyang {
@@ -149,6 +170,158 @@ span.yin-yang:hover {
     100% {
         transform: scale(1);
     }
+}
+
+.section1 {
+    background-image: url(./image/Charles\ Anderson1.png);
+    background-repeat: no-repeat;
+    background-size: 100% 120vh;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    animation: "sec01" 2.1s linear 5;
+}
+
+@keyframes yinyang2 {
+    25% {
+        transform: scale(1);
+        transform: rotate(720deg);
+        color: dodgerblue;
+        text-shadow: 0px 0px 3px rgb(255, 255, 255);
+    }
+
+    50% {
+        transform: scale(1.6);
+        color: rgb(0, 68, 255);
+        text-shadow: 0px 0px 7px white;
+    }
+
+    75% {
+        transform: scale(0.8);
+        color: dodgerblue;
+        text-shadow: 0px 0px 5px rgb(255, 255, 255);
+    }
+
+    100% {
+        transform: scale(1);
+        text-shadow: 0px 0px 3px dodgerblue;
+    }
+}
+
+.sec01_texts {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    animation: "yinyang2" 2s 1;
+}
+
+@keyframes sec01 {
+    0% {
+        text-shadow: 0px 0px 1px dodgerblue;
+    }
+
+    25%{
+       text-shadow: 0px 0px 10px dodgerblue;
+    }
+    
+    50%{
+       text-shadow: 0px 0px 30px dodgerblue;
+    }
+
+    75%{
+       text-shadow: 0px 0px 10px dodgerblue;
+    }
+
+    100% {
+        text-shadow: 0px 0px 3px dodgerblue;
+    }
+
+}
+
+.sec1_text1 {
+    font-size: 70px;
+    font-weight: 200;
+    margin-bottom: -10px;
+    animation: "sec01_text1" 1s 1;
+}
+
+.sec1_text2 {
+    font-size: 70px;
+    font-weight: 900;
+    margin-bottom: 25px;
+    animation: "sec01_text2" 1.3s 1;
+}
+
+.sec1_text3 {
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    animation: "sec01_text3" 1.5s 1;
+}
+
+@keyframes sec01_text1 {
+    0% {
+        position: relative;
+        left: 100%;
+        opacity: 0;
+        filter: blur(4px);
+    }
+
+    50%{
+        position: relative;
+        left: -60%;
+        filter: blur(1px);
+    }
+
+    100% {
+        position: relative;
+        left: 0%;
+        opacity: 1;
+    }
+
+}
+
+@keyframes sec01_text2 {
+    0% {
+        position: relative;
+        right: 100%;
+        opacity: 0;
+    }
+
+    50%{
+        position: relative;
+        right: -50%;
+        filter: blur(1px);
+    }
+
+    100% {
+        position: relative;
+        right: 0%;
+        opacity: 1;
+    }
+
+}
+
+@keyframes sec01_text3 {
+    0% {
+        position: relative;
+        top: 100%;
+        opacity: 0;
+        filter: blur(1px);
+    }
+
+    100% {
+        position: relative;
+        top: 0%;
+        opacity: 1;
+    }
+
 }
 
 .section2 {
@@ -191,7 +364,7 @@ span.yin-yang:hover {
 }
 
 .box {
-    animation: "box" 1s 1;
+    animation: "box" 1.3s 1;
     width: 200px;
     height: 80px;
     background-color: #313131;
@@ -277,6 +450,7 @@ span.yin-yang:hover {
     justify-content: center;
     align-items: center;
     gap: 60px;
+    animation: "box" 1.3s 1;
 }
 
 .sec3_text_hover {
@@ -298,11 +472,12 @@ span.yin-yang:hover {
     flex-wrap: wrap;
     gap: 30px;
     justify-content: center;
+    animation: "box" 1.3s 1;
 }
 
 .sec3_img {
     position: relative;
-
+    animation: "box" 1.3s 1;
 }
 
 .sec3_img::before {
@@ -336,7 +511,6 @@ span.yin-yang:hover {
     height: 500px;
     border-radius: 10px;
     margin-bottom: 50px;
-
 }
 
 .sec3_image {
@@ -419,6 +593,7 @@ span.yin-yang:hover {
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.24);
     top: 0;
     transition: 0.3s;
+    animation: "box" 1.3s 1;
 }
 
 .sec4_boxes:hover {
@@ -577,6 +752,7 @@ hr {
     align-items: center;
     height: 7%;
     padding-bottom: 60px;
+    animation: "box" 1.3s 1;
 }
 
 .thin_education {
@@ -614,20 +790,6 @@ hr {
     .thin_educations {
         margin-left: -245px;
     }
-
-    .sec12_end_icon {
-        color: black;
-        padding: 15px;
-        font-size: 25px;
-    }
-}
-
-@media (min-width: 1500px) and (max-width: 1700px) {
-    .sec12_end_icon {
-        color: black;
-        padding: 15px;
-        font-size: 25px;
-    }
 }
 
 @media (min-width: 1701px) and (max-width: 1850px) {
@@ -654,6 +816,7 @@ hr {
     top: 0;
     transition: 0.3s;
     padding: 30px;
+    animation: "box" 1.3s 1;
 }
 
 .sec5_boxes:hover {
@@ -735,6 +898,7 @@ hr {
     top: 0;
     transition: 0.3s;
     padding: 20px;
+    animation: "box" 1.3s 1;
 }
 
 .sec6_boxes:hover {
@@ -816,6 +980,7 @@ hr {
     display: flex;
     width: 700px;
     height: 480px;
+    animation: "box" 1.3s 1;
 }
 
 .sec7_texts {
@@ -968,6 +1133,7 @@ hr {
     width: 60px;
     height: 60px;
     border-radius: 100px;
+    animation: "box" 1.3s 1;
 }
 
 .sec8_boxes_box {
@@ -1033,6 +1199,7 @@ hr {
     box-shadow: 0 1px 8px rgba(0, 0, 0, 0.24);
     top: 0;
     transition: 0.3s;
+    animation: "box" 1.3s 1;
 }
 
 .sec9_boxes:hover {
@@ -1051,8 +1218,8 @@ hr {
     top: 0;
     border-radius: 10px;
     box-shadow: 0 1px 8px rgba(0, 0, 0, 0.24);
-    top: 0;
     transition: 0.3s;
+    animation: "box" 1.3s 1;
 }
 
 .sec9_boxeses:hover {
@@ -1090,6 +1257,7 @@ hr {
     font-size: 50px;
     width: 55px;
     height: 55px;
+    animation: "box" 1.3s 1;
 }
 
 .sec9_paragraph {
@@ -1105,54 +1273,31 @@ hr {
     text-align: center;
 }
 
-.learn_more {
-    position: relative;
-    justify-self: center;
+.sec9_learn {
     margin-top: 15px;
-    font-size: 17px;
-    font-weight: 200;
-    left: 0px;
-    right: 0px;
-    transition: 0.3s;
-}
-
-.learn_more::before {
-    content: "Learn More ";
-    position: relative;
     justify-self: center;
     color: #bac964;
-    font-size: 17px;
-    font-weight: 200;
-    top: 0px;
-    left: -10px;
-    right: 0px;
-    transition: 0.3s;
+    width: 101px;
 }
 
-.learn_more:hover::before {
-    position: absolute;
-    width: 500px;
-    left: -70px;
-    transition: 0.3s;
-
+.learn_more_text {
+    position: relative;
 }
 
 .sec9_icons {
     position: relative;
-    justify-self: center;
-    color: #bac964;
-    font-size: 17px;
-    font-weight: 200;
-    top: 0px;
-    left: 0px;
-    right: -70px;
-    transition: 0.3s;
 }
 
-.learn_more:hover .sec9_icons {
-    position: absolute;
-    right: -80px;
-    transition: 0.3s;
+.sec9_learn:hover .learn_more_text {
+    left: -5px;
+    color: dodgerblue;
+    transition: 0.2s;
+}
+
+.sec9_learn:hover .sec9_icons {
+    left: 5px;
+    color: dodgerblue;
+    transition: 0.2s;
 }
 
 .section10 {
@@ -1176,6 +1321,7 @@ hr {
     height: 550px;
     display: flex;
     gap: 25px;
+    animation: "box" 1.3s 1;
 }
 
 .sec10_boxes {
@@ -1202,6 +1348,7 @@ hr {
     height: 55%;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px;
+    animation: "box" 1.3s 1;
 }
 
 .sec10_green_text {
@@ -1247,10 +1394,16 @@ hr {
 
 .sec10_date {
     font-size: 15px;
+    transition: 0.3s;
 }
 
 .sec10_date_2 {
     font-size: small;
+    transition: 0.3s;
+}
+
+.sec10_green_text_and_icon {
+    transition: 0.3s;
 }
 
 .sec10_green_text_and_icon:hover {
@@ -1277,6 +1430,7 @@ hr {
     width: 1300px;
     height: 500px;
     display: flex;
+    animation: "box" 1.3s 1;
 }
 
 .sec11_boxes {
@@ -1331,11 +1485,24 @@ hr {
 
 .sec11_message {
     margin: 8px 0px 0px 0px;
-    border: 1px solid rgb(99, 99, 99);
-    background-color: #333;
     border-radius: 5px;
     width: 99%;
     height: 40%;
+}
+
+.sec11_messaged {
+    border: 1px solid rgb(99, 99, 99);
+    background-color: #333;
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 2%;
+    padding-left: 2%;
+    resize: vertical;
 }
 
 .send_message {
@@ -1396,6 +1563,8 @@ input {
     color: #bac964;
     font-weight: 300;
     font-size: 16px;
+    transition: 0.3s;
+    cursor: pointer;
 }
 
 .sec11_green_1:hover {
@@ -1415,6 +1584,8 @@ input {
     color: #bac964;
     font-weight: 300;
     font-size: 16px;
+    transition: 0.3s;
+    cursor: pointer;
 }
 
 .sec11_green_2:hover {
@@ -1457,6 +1628,11 @@ input {
 .sec12_end_green_text {
     color: #bac964;
     text-decoration-line: underline;
+    transition: 0.3s;
+}
+
+.sec12_end_green_text:hover {
+    color: dodgerblue;
 }
 
 .sec12_boxes_2 {
@@ -1474,7 +1650,8 @@ input {
     color: white;
     padding: 15px;
     font-size: 25px;
-    transition: 0.2s;
+    transition: 0.3s;
+    animation: "box" 1.3s 1;
 }
 
 .sec12_end_icon:hover {
