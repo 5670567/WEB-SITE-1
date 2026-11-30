@@ -79,7 +79,7 @@ span.Home {
     top: -2px;
     font-size: 14px;
     letter-spacing: 3px;
-    transition: 0.3s;   
+    transition: 0.3s;
 }
 
 span.Portfolio {
@@ -225,16 +225,16 @@ span.yin-yang:hover {
         text-shadow: 0px 0px 1px dodgerblue;
     }
 
-    25%{
-       text-shadow: 0px 0px 10px dodgerblue;
-    }
-    
-    50%{
-       text-shadow: 0px 0px 30px dodgerblue;
+    25% {
+        text-shadow: 0px 0px 10px dodgerblue;
     }
 
-    75%{
-       text-shadow: 0px 0px 10px dodgerblue;
+    50% {
+        text-shadow: 0px 0px 30px dodgerblue;
+    }
+
+    75% {
+        text-shadow: 0px 0px 10px dodgerblue;
     }
 
     100% {
@@ -273,7 +273,7 @@ span.yin-yang:hover {
         filter: blur(4px);
     }
 
-    50%{
+    50% {
         position: relative;
         left: -60%;
         filter: blur(1px);
@@ -294,7 +294,7 @@ span.yin-yang:hover {
         opacity: 0;
     }
 
-    50%{
+    50% {
         position: relative;
         right: -50%;
         filter: blur(1px);
@@ -778,17 +778,52 @@ hr {
     height: 69.7%;
 }
 
-@media (min-width: 1500px) and (max-width: 1700px) {
+@media (min-width: 1350px) and (max-width: 1598px) {
+    .sec5_box {
+        width: 97%;
+    }
+
+    .thin_education {
+        margin-left: -430px;
+    }
+
+    .thin_educations {
+        margin-left: -218px;
+    }
+
+    .sec3_images {
+        width: 100%;
+        height: 75%;
+    }
+
+    .sec3_image_box {
+        width: 100%;
+    }
+
+    .sec4_boxes {
+        width: 30%;
+    }
+
+    .section7 {
+        padding: 100px;
+    }
+
+    .section8 {
+        padding: 20px;
+    }
+}
+
+@media (min-width: 1599px) and (max-width: 1700px) {
     .sec5_box {
         width: 86%;
     }
 
     .thin_education {
-        margin-left: -400px;
+        margin-left: -420px;
     }
 
     .thin_educations {
-        margin-left: -245px;
+        margin-left: -290px;
     }
 }
 
