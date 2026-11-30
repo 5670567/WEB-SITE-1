@@ -217,7 +217,7 @@ span.yin-yang:hover {
     justify-content: center;
     flex-direction: column;
     color: white;
-    animation: "yinyang2" 2s 1;
+    animation: "yinyang2" 3s 1;
 }
 
 @keyframes sec01 {
