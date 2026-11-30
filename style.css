@@ -14,7 +14,7 @@
     background-color: black;
 }
 
-html{
+html {
     scroll-behavior: smooth;
 }
 
@@ -28,7 +28,7 @@ a {
 }
 
 div.head {
-    width: 100%;
+    width: 100vw;
     height: 70px;
     background-color: #363636;
     border-bottom: 1px solid rgb(41, 41, 41);
@@ -38,7 +38,8 @@ div.head {
     position: fixed;
 }
 
-footer{
+footer {
+    width: 100%;
     background-color: #1a1a1a;
     height: 290px;
     display: flex;
@@ -151,6 +152,7 @@ span.yin-yang:hover {
 }
 
 .section2 {
+    width: 100%;
     height: 340px;
     background-color: #1a1a1a;
     display: flex;
@@ -163,7 +165,6 @@ span.yin-yang:hover {
     display: flex;
     justify-content: center;
     align-items: end;
-
 }
 
 .thin {
@@ -181,6 +182,7 @@ span.yin-yang:hover {
 }
 
 .figures {
+    width: 100%;
     height: 60%;
     display: flex;
     justify-content: center;
@@ -197,7 +199,6 @@ span.yin-yang:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
     font-weight: 700;
     font-size: 18px;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.24);
@@ -558,6 +559,7 @@ hr {
 
 .section5 {
     background-color: rgb(37, 37, 37);
+    width: 100%;
     height: 1350px;
 }
 
@@ -598,7 +600,48 @@ hr {
     gap: 23px;
     width: 70%;
     height: 69.7%;
+}
 
+@media (min-width: 1500px) and (max-width: 1700px) {
+    .sec5_box {
+        width: 86%;
+    }
+
+    .thin_education {
+        margin-left: -400px;
+    }
+
+    .thin_educations {
+        margin-left: -245px;
+    }
+
+    .sec12_end_icon {
+        color: black;
+        padding: 15px;
+        font-size: 25px;
+    }
+}
+
+@media (min-width: 1500px) and (max-width: 1700px) {
+    .sec12_end_icon {
+        color: black;
+        padding: 15px;
+        font-size: 25px;
+    }
+}
+
+@media (min-width: 1701px) and (max-width: 1850px) {
+    .sec5_box {
+        width: 79%;
+    }
+
+    .thin_education {
+        margin-left: -400px;
+    }
+
+    .thin_educations {
+        margin-left: -299px;
+    }
 }
 
 .sec5_boxes {
@@ -1184,16 +1227,16 @@ hr {
     line-height: 1.5;
 }
 
-.sec10_green_link_1{
+.sec10_green_link_1 {
     position: absolute;
     top: 500px;
     left: 30px;
     color: #bac964;
     font-size: medium;
-    
+
 }
 
-.sec10_green_link_2{
+.sec10_green_link_2 {
     position: absolute;
     top: 500px;
     left: 150px;
@@ -1202,15 +1245,15 @@ hr {
     font-weight: 300;
 }
 
-.sec10_date{
+.sec10_date {
     font-size: 15px;
 }
 
-.sec10_date_2{
+.sec10_date_2 {
     font-size: small;
 }
 
-.sec10_green_text_and_icon:hover{
+.sec10_green_text_and_icon:hover {
     color: dodgerblue;
 }
 
@@ -1251,7 +1294,7 @@ hr {
     height: 100%;
 }
 
-.sec11_header_text{
+.sec11_header_text {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: 200;
     color: white;
@@ -1259,7 +1302,7 @@ hr {
 }
 
 
-.sec11_Name{
+.sec11_Name {
     margin: 8px 0px;
     border: 1px solid rgb(99, 99, 99);
     background-color: #333;
@@ -1268,7 +1311,7 @@ hr {
     height: 45px;
 }
 
-.sec11_Email{
+.sec11_Email {
     margin: 8px 0px;
     border: 1px solid rgb(99, 99, 99);
     background-color: #333;
@@ -1277,7 +1320,7 @@ hr {
     height: 45px;
 }
 
-.sec11_Phone{
+.sec11_Phone {
     margin: 8px 0px;
     border: 1px solid rgb(99, 99, 99);
     background-color: #333;
@@ -1286,7 +1329,7 @@ hr {
     height: 45px;
 }
 
-.sec11_message{
+.sec11_message {
     margin: 8px 0px 0px 0px;
     border: 1px solid rgb(99, 99, 99);
     background-color: #333;
@@ -1295,7 +1338,7 @@ hr {
     height: 40%;
 }
 
-.send_message{
+.send_message {
     margin: 15px 0px;
     text-align: center;
     text-transform: uppercase;
@@ -1311,12 +1354,12 @@ hr {
     transition: 0.3s;
 }
 
-.send_message:hover{
+.send_message:hover {
     background-color: dodgerblue;
     color: #333;
 }
 
-input{
+input {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: white;
     font-size: 18px;
@@ -1329,24 +1372,24 @@ input{
     padding-left: 2%;
 }
 
-.section11_text{
+.section11_text {
     color: rgb(161, 161, 161);
 }
 
-.section11_text_2{
+.section11_text_2 {
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 13px;
     font-weight: 700;
 }
 
-.sec11_little_text_1{
+.sec11_little_text_1 {
     position: relative;
     margin-top: 20px;
     top: 0px;
 }
 
-.sec11_green_1{
+.sec11_green_1 {
     position: relative;
     top: 10px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -1355,17 +1398,17 @@ input{
     font-size: 16px;
 }
 
-.sec11_green_1:hover{
+.sec11_green_1:hover {
     color: dodgerblue;
 }
 
-.sec11_little_text_2{
+.sec11_little_text_2 {
     position: relative;
     margin-top: 20px;
     top: 0px;
 }
 
-.sec11_green_2{
+.sec11_green_2 {
     position: relative;
     top: 10px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -1374,49 +1417,49 @@ input{
     font-size: 16px;
 }
 
-.sec11_green_2:hover{
+.sec11_green_2:hover {
     color: dodgerblue;
 }
 
-.sec11_little_text_3{
+.sec11_little_text_3 {
     position: relative;
     top: 25px;
 }
 
-.sec11_gray{
+.sec11_gray {
     position: relative;
     top: 40px;
 }
 
-.sec11_little_text_4{
+.sec11_little_text_4 {
     position: relative;
     top: 60px;
 }
 
-.sec11_text_gray{
+.sec11_text_gray {
     position: relative;
     top: 80px;
 }
 
-.sec12_boxes{
+.sec12_boxes {
     height: 20%;
     display: flex;
     justify-content: center;
     align-items: end;
 }
 
-.sec12_text{
+.sec12_text {
     color: rgb(163, 163, 163);
     font-size: 17px;
     font-weight: 300;
 }
 
-.sec12_end_green_text{
+.sec12_end_green_text {
     color: #bac964;
     text-decoration-line: underline;
 }
 
-.sec12_boxes_2{
+.sec12_boxes_2 {
     width: 100vw;
     height: 60%;
     display: flex;
@@ -1425,10 +1468,15 @@ input{
     padding-top: 40px;
 }
 
-.sec12_end_icon{
+.sec12_end_icon {
     background-color: rgb(53, 53, 53);
     border-radius: 100px;
     color: white;
     padding: 15px;
     font-size: 25px;
+    transition: 0.2s;
+}
+
+.sec12_end_icon:hover {
+    color: dodgerblue;
 }
